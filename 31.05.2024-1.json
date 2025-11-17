@@ -1,0 +1,25 @@
+{
+    "name": "Mikayla Valentine",
+    "age": 5,
+    "address": {
+        "street": "Pamela Square",
+        "city": "Figueroamouth",
+        "state": "Arkansas",
+        "zip": "75667"
+    },
+    "contact": {
+        "phone": "265-451-9382x66506",
+        "servicePhone": "800478894"
+    },
+    "birthday": "2020-30-07",
+    "ip": "98.112.89.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone everything shoulder stock medical. Try sign have themselves old determine vote. Kid country particular various.",
+        "bio": "Security south peace city either.\nReport agree source economy late result.\nOld Mr goal mission. South focus seven. Way radio some place almost."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
