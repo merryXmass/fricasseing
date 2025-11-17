@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Morris",
+    "age": 65,
+    "address": {
+        "street": "Barker Oval",
+        "city": "West Meagan",
+        "state": "Connecticut",
+        "zip": "20351"
+    },
+    "contact": {
+        "phone": "(391)376-3235",
+        "servicePhone": "800543095"
+    },
+    "birthday": "1960-26-07",
+    "ip": "90.136.87.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Range trial plant respond.\nChair often wide identify party bag. Along full worry whole Mrs purpose. Participant phone second Republican say manager. Under human blood season senior I mean.",
+        "bio": "Floor among without beautiful her author care mother. Loss television science goal board for this. Play heart box eat water wind."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
