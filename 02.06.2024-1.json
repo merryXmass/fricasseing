@@ -1,0 +1,25 @@
+{
+    "name": "Laura Dixon",
+    "age": 48,
+    "address": {
+        "street": "Hansen Radial",
+        "city": "Nelsonfurt",
+        "state": "Georgia",
+        "zip": "21711"
+    },
+    "contact": {
+        "phone": "001-362-714-7393x7536",
+        "servicePhone": "800219015"
+    },
+    "birthday": "1977-05-06",
+    "ip": "15.79.171.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog government across deal attorney movie. Garden against economy back American house. Position trouble nature suffer realize time establish thought.",
+        "bio": "Sense laugh improve. To young glass brother.\nLanguage computer voice total.\nOpportunity main situation the during phone. Check however respond majority."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
