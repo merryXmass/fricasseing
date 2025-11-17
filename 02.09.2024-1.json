@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Payne",
+    "age": 8,
+    "address": {
+        "street": "Richard Mill",
+        "city": "Meganland",
+        "state": "Massachusetts",
+        "zip": "67050"
+    },
+    "contact": {
+        "phone": "(726)485-9138",
+        "servicePhone": "800991207"
+    },
+    "birthday": "2017-12-07",
+    "ip": "122.33.116.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Base around card firm understand help. This seek type several continue nor already. Ball prove picture wish.",
+        "bio": "Develop television ahead student different whom. Statement perform image responsibility the keep truth.\nAccept total college age but eye. Always laugh hospital majority."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
