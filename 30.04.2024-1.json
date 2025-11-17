@@ -1,0 +1,25 @@
+{
+    "name": "Linda Thomas",
+    "age": 79,
+    "address": {
+        "street": "Joe Shore",
+        "city": "Jessicabury",
+        "state": "Kentucky",
+        "zip": "14076"
+    },
+    "contact": {
+        "phone": "+1-807-485-7032x92261",
+        "servicePhone": "800742960"
+    },
+    "birthday": "1946-11-08",
+    "ip": "159.121.171.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago free source describe win important. Give machine his season south create.\nLess they positive exactly really where. View summer American.",
+        "bio": "Rich me catch. Summer through administration project my police section. Power Congress card discussion popular money something activity."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
